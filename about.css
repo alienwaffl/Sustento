@@ -1,0 +1,197 @@
+html {
+	overflow-x: hidden;
+}
+
+#title {
+	font-family: "Harrington", sans-serif;
+	color: gold;
+	background-color: #996515;
+	width: 100%;
+	padding: 50px 20px 20px 20px;
+	font-size: 70px;
+	position: relative;
+	margin-top: 0px;
+}
+
+#title a {
+	text-decoration: none;
+	color: inherit;
+}
+
+#footer {
+	background-color: #996515;
+	text-align:center;
+	font-family: Harrington, Sans-Serif;
+	color:gold;
+	font-size: 30px;
+	padding: 5px;
+    margin-bottom: 0;
+}
+
+#footer p {
+	margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+#title a:hover {
+  color: white;
+}
+#taste {
+	color: gold;
+	font-family: "Papyrus", sans-serif;
+	font-size: 30px;
+	position: relative;
+	left:430px;
+	bottom: 105px;
+}
+
+.swirl{
+	font-family: "Harrington", sans-serif;
+	color: gold;
+	font-size: 70px;
+	position: absolute;
+    top: 5px;    
+    right: 1150px;  
+    margin: 0;
+}
+
+.swirl1{
+	font-family: "Harrington", sans-serif;
+	color: gold;
+	font-size: 70px;
+	position: absolute;
+    top: 5px;    
+    right: 880px;  
+    margin: 0;
+}
+
+.swirl2{
+	font-family: "Harrington", sans-serif;
+	color: gold;
+	font-size: 70px;
+	position: absolute;
+    top: 5px;    
+    right: 580px;  
+    margin: 0;
+}
+
+.swirl3{
+	font-family: "Harrington", sans-serif;
+	color: gold;
+	font-size: 70px;
+	position: absolute;
+    top: 5px;    
+    right: 230px;  
+    margin: 0;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+	background-color: #F5EFE3;
+	zoom: 67%
+}
+
+.navbar a {
+	color: gold;
+	font-family: "Papyrus", sans-serif;
+	font-size: 50px;
+	text-decoration: none;
+}
+
+a:hover {
+  color: white;
+}
+
+#home {
+    position: absolute;
+    top: 15px;    
+    right: 950px;  
+    margin: 0;
+  }
+  
+#aboutus {
+    position: absolute;
+    top: 15px;    
+    right: 650px;  
+    margin: 0;
+}
+ 
+#contactus {
+    position: absolute;
+    top: 15px;    
+    right: 290px;  
+    margin: 0;
+}
+
+#gallery {
+    position: absolute;
+    top: 15px;    
+    right: 50px;  
+    margin: 0;
+}
+
+#team {
+    font-family: Harrington, sans-serif;
+    color: #996515;
+    font-size: 70px;
+    text-align: center;
+    position: relative;
+    bottom: 70px;
+}
+
+#purpose {
+    color:#996515;
+    font-family: Aptos, sans-serif;
+    text-align:center;
+    font-size: 30px;
+    position: relative;
+    bottom: 80px;
+    padding-bottom: 100px;
+}
+
+.members li {
+    display:inline;
+    padding-right: 290px;
+    text-align: center;
+    position: relative;
+    bottom: 70px;
+    color: gold;
+    font-family: Aptos, sans-serif;
+    font-size: 50px;
+    background-color: #996515;
+}
+
+.maiko {
+    padding: 10px;
+    position: relative;
+    bottom: 100px;
+    left: 100px;
+    color:#996515;
+    font-family: Aptos, sans-serif;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.fiona {
+    padding: 10px;
+    position: relative;
+    bottom: 290px;
+    left: 1430px;
+    color:#996515;
+    font-family: Aptos, sans-serif;
+    font-size: 30px;
+}
+
+.yikai {
+    padding: 10px;
+    position: relative;
+    bottom: 442px;
+    left: 890px;
+    color:#996515;
+    font-family: Aptos, sans-serif;
+    font-size: 30px;
+}

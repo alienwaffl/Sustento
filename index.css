@@ -1,0 +1,233 @@
+#title {
+	font-family: "Harrington", sans-serif;
+	color: gold;
+	background-color: #996515;
+	width: 100%;
+	padding: 50px 20px 20px 20px;
+	font-size: 70px;
+	position: relative;
+	margin-top: 0px;
+}
+
+#title a {
+	text-decoration: none;
+	color: inherit;
+}
+
+#footer {
+	background-color: #996515;
+	text-align:center;
+	font-family: Harrington, Sans-Serif;
+	color:gold;
+	font-size: 30px;
+	padding: 5px;
+}
+
+#footer p {
+	margin-bottom: 0;
+}
+
+#title a:hover {
+  color: white;
+}
+
+#taste {
+	color: gold;
+	font-family: "Papyrus", sans-serif;
+	font-size: 30px;
+	position: relative;
+	left:430px;
+	bottom: 105px;
+}
+
+.swirl{
+	font-family: "Harrington", sans-serif;
+	color: gold;
+	font-size: 70px;
+	position: absolute;
+    top: 5px;    
+    right: 1150px;  
+    margin: 0;
+}
+
+.swirl1{
+	font-family: "Harrington", sans-serif;
+	color: gold;
+	font-size: 70px;
+	position: absolute;
+    top: 5px;    
+    right: 880px;  
+    margin: 0;
+}
+
+.swirl2{
+	font-family: "Harrington", sans-serif;
+	color: gold;
+	font-size: 70px;
+	position: absolute;
+    top: 5px;    
+    right: 580px;  
+    margin: 0;
+}
+
+.swirl3{
+	font-family: "Harrington", sans-serif;
+	color: gold;
+	font-size: 70px;
+	position: absolute;
+    top: 5px;    
+    right: 230px;  
+    margin: 0;
+}
+
+#calamay {
+	width: 30%;
+	border-radius: 10px;
+	height: auto;
+	aspect-ratio: 4/3;
+	position: relative;
+	left: 50px;
+	bottom: 100px;
+}
+
+#what {
+    font-family: "Aptos Serif";
+    color: #996515;
+    font-size: 60px;
+    position: relative;
+	text-align: center;
+    bottom: 100px;
+}
+
+#why {
+    font-family: "Aptos Serif";
+    color: #996515;
+    font-size: 60px;
+    position: relative;
+	padding-top: 20px;
+    left: 30px;
+    bottom: 100px;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+	overflow-x: hidden;
+}
+
+#fod {
+    width: 94.5%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 10px;
+    position: relative;
+    left: 50px;
+    bottom: 100px;
+}
+
+.gallery-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 20px;
+  position: relative;
+  bottom: 150px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.riches {
+  display: block;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  align-items: start;
+  border-radius: 10px;
+}
+
+.riches {
+  margin: 0;
+  text-align: center;
+}
+
+.imag {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 20px;
+}
+
+.imag img {
+	display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 4px;
+  border: solid 3px rgb(165, 99, 0);
+}
+
+.imag figcaption {
+  margin-top: 4px;
+  font-size: 40px;
+  color: #996515;
+  font-family: Papyrus;
+}
+
+
+#we {
+    color: #F5EFE3;
+    font-family: Aptos;
+    font-size: 50px;
+    position: relative;
+    left: 50px;
+    bottom: 100px;
+    background-color: #996515;
+    width: 100%;
+    padding: 10px;
+    padding-left: 20px;
+    border-radius: 10px;
+}
+
+
+body {
+	background-color: #F5EFE3;
+	zoom: 67%
+}
+
+.navbar a {
+	color: gold;
+	font-family: "Papyrus", sans-serif;
+	font-size: 50px;
+	text-decoration: none;
+}
+
+a:hover {
+  color: white;
+}
+
+#home {
+    position: absolute;
+    top: 15px;    
+    right: 950px;  
+    margin: 0;
+  }
+  
+#aboutus {
+    position: absolute;
+    top: 15px;    
+    right: 650px;  
+    margin: 0;
+}
+ 
+#contactus {
+    position: absolute;
+    top: 15px;    
+    right: 290px;  
+    margin: 0;
+}
+
+#gallery {
+    position: absolute;
+    top: 15px;    
+    right: 50px;  
+    margin: 0;
+}
